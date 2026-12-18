@@ -1,0 +1,11 @@
+.env
+.env.local
+.env*.local
+print-agent/.env
+node_modules
+print-agent/node_modules
+print-agent/logs
+print-agent/temp
+*firebase-adminsdk*.json
+service-account*.json
+.next
